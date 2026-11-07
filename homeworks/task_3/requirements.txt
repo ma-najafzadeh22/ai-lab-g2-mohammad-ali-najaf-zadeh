@@ -1,0 +1,7 @@
+# Python 3.9+ (the notebook uses zoneinfo from the standard library)
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+datasets>=2.14
+Pillow>=9.0
+ipykernel>=6.25
