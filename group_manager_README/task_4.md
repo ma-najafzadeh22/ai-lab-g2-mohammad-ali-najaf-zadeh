@@ -13,7 +13,7 @@
 | #   | نام و نام خانوادگی | لینک مخزن GitHub                |
 | --- | ------------------ | -------------------------------- |
 | ۱   | محمدعلی نجف‌زاده   | [لینک مخزن](https://github.com/ma-najafzadeh22/ai-lab-g2-mohammad-ali-najaf-zadeh/) |
-| ۲   | رضا دهقانی         | [لینک مخزن](https://github.com/rezolens/ai-lab-all-step-reza-dehghani/tree/main/step%204) |
+| ۲   | رضا دهقانی         | [لینک مخزن](https://github.com/rezolens/ai-lab-all-step-reza-dehghani) |
 | ۳   | امیرحسین حسنی      | [لینک مخزن](https://github.com/deathtoconding/AI-lab-amirhossein-hassani) |
 | ۴   | امیرحسین نوروزی    | [لینک مخزن](https://github.com/nrzAmirHo3in/ai-lab-g3-all-steps-amirhossein-noroozi/tree/main/step-4/) |
 
